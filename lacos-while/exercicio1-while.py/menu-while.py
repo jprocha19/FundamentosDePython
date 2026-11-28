@@ -10,7 +10,18 @@ while opcao != "0" :
     print("0) Sair")
     opcao = input("Digite uma opção: ")
 
-
+    if opcao == "1" :
+        print("Digitou a opção 1")
+    elif opcao == "2" :
+        print("Digitou a opção 2")
+    elif opcao == "3" :
+        print("Digitou a opção 3")
+    elif opcao == "4" :
+        print("Digitou a opção 4")
+    elif opcao == "0" :
+        print("Digitou a opção 0")
+    else :
+        print("Opção Inválida")
 
 
 
